@@ -2,6 +2,37 @@
 
 A Python data analysis project that explores retail sales data, calculates revenue and product performance, cleans the dataset, and creates visualisations for business insights.
 
+## Executive Summary
+
+This project analyses five months of retail transaction data to identify sales performance, customer demand, revenue trends, and growth opportunities. The analysis converts raw CSV records into a cleaned dataset and presents both operational metrics and visual business insights.
+
+## Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total revenue | R89,000 |
+| Average revenue per transaction | R5,933.33 |
+| Total units sold | 57 |
+| Highest-revenue product | Laptop — R51,000 |
+| Best-selling product by quantity | Mouse — 23 units |
+| Highest-revenue category | Electronics — R70,200 |
+| Best-performing month | March — R29,300 |
+
+## Business Insights
+
+- **Electronics dominate revenue:** Electronics generated R70,200, representing approximately 78.9% of total revenue. This category should remain the primary focus for inventory investment and promotion.
+- **The Laptop is the strongest premium product:** Although Mice sold the highest quantity, Laptops generated R51,000 in revenue. Laptops account for 57.3% of total revenue and are the main revenue driver.
+- **Accessories have high sales volume but lower revenue:** The Mouse sold 23 units, and the Headphones sold nine units, but accessory revenue is lower because unit prices are substantially below those of electronic devices.
+- **March was the peak sales month:** March recorded R29,300 in revenue, followed by January at R26,000. Campaign timing should consider these stronger periods.
+- **January and March together contributed R55,300:** These two months accounted for 62.1% of total revenue, indicating significant month-to-month revenue concentration.
+
+## Business Recommendations
+
+1. Prioritise Laptop availability and protect stock levels for this high-value product.
+2. Use bundle promotions to pair high-demand accessories with premium electronics.
+3. Investigate the factors behind the strong March performance and repeat successful campaign, pricing, or stock strategies.
+4. Continue monitoring monthly revenue and category performance to support data-led inventory planning.
+
 ## Features
 
 - Loads raw sales data from CSV
@@ -78,6 +109,18 @@ The script calculates:
 - Highest-revenue product
 - Best-performing month
 - Highest-revenue category
+
+## Analysis Methodology
+
+1. Load the raw sales data with pandas.
+2. Calculate revenue for every order: `Quantity × Unit_Price`.
+3. Check for missing values and duplicate records.
+4. Remove missing and duplicate records.
+5. Convert the Date field to datetime format.
+6. Save the cleaned dataset.
+7. Aggregate sales by product, category, and month.
+8. Generate charts with Matplotlib.
+9. Summarise the findings as business insights.
 
 ## Data Columns
 
