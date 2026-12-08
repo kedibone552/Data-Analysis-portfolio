@@ -97,3 +97,21 @@ The cleaned dataset also includes:
 ## Author
 
 Kedibone
+
+## Visualisations
+
+### Monthly Revenue
+
+![Monthly Retail Revenue](visualisations/monthly_sales%20%282%29.png)
+
+### Best-Selling Products
+
+![Best-Selling Products](visualisations/product_sales%20%281%29.png)
+
+### Revenue by Product Category
+
+![Revenue by Product Category](visualisations/category_revenue.png)
+
+### Daily Retail Sales Trend
+
+![Daily Retail Sales Trend](visualisations/daily_sales_trend.png)
